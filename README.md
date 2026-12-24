@@ -1,71 +1,28 @@
-# React Map, Weather & AI Frontend
+# Weather and AI travel advice: frontend
 
-This is the React frontend for the Weather + AI camping planner app. It allows users to:
+Pick a place on the map, see its 5-day forecast and get AI-generated travel advice for it. The advice comes from the [backend](https://github.com/bekajorjikia/WEATHER-AI-BACK).
 
-Select a location on a map
+## Run locally
 
-View 5-day weather forecast
-
-Get AI-generated travel advice based on the forecast
-
-# 🌍 Features
-
-Interactive map using Leaflet
-
-Location search via leaflet-geosearch
-
-Weather data from OpenWeatherMap API
-
-AI integration to suggest travel plans with React Markdown rendering
-
-# 🧱 Tech Stack
-
-React 19
-
-Leaflet / React-Leaflet
-
-Axios
-
-React Markdown
-
-TypeScript (recommended)
-
-# 📦 Dependencies
-
-"axios": "^1.8.4",
-"leaflet": "^1.9.4",
-"leaflet-geosearch": "^4.2.0",
-"react": "^19.0.0",
-"react-dom": "^19.0.0",
-"react-leaflet": "^5.0.0",
-"react-markdown": "^10.1.0"
-
-# 🚀 Getting Started
-
-git clone https://github.com/bekusha/Weather-Clothing--Front.git
-cd frontend
+```bash
+git clone https://github.com/bekajorjikia/Weather-Clothing--Front.git
+cd Weather-Clothing--Front
 npm install
+```
 
-# Add your API key in a .env file
-VITE_WEATHER_API_KEY=your_openweathermap_api_key
-VITE_API_BASE_URL=your_base_api_url
+Create a `.env` file:
 
-# Start development server
+```env
+VITE_WEATHER_API_KEY=your_openweathermap_key
+VITE_API_BASE_URL=http://localhost:3000
+```
+
+```bash
 npm run dev
+```
 
-🔐 Environment Variables
+Run the backend on port 3000 for AI advice. The frontend only needs the OpenWeatherMap key to fetch a forecast.
 
-Make sure to create a .env file:
+## Stack
 
-VITE_WEATHER_API_KEY=your_api_key_here
-
-# 🛠 Build
-
-npm run build
-
-Deploy the /dist folder to Netlify or any static hosting.
-
-
-# ✅ Author
-
-Made by [Beka Jorjikia - beka.jorjikia@gmail.com]
+React 19, TypeScript, Leaflet, OpenWeatherMap API
